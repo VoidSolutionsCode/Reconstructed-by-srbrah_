@@ -1,0 +1,3723 @@
+-- Reconstructed from Luau bytecode. Original comments and names are not restored.
+local _registers = {}
+local _result_top = 14
+local _result_pack, _result_unpack = table.pack, table.unpack
+local function _store_results(first, ...)
+    local values = _result_pack(...)
+    for i = 1, values.n do
+        local slot = first+i-1
+        _registers[slot] = values[i]
+    end
+    _result_top = first+values.n
+end
+local function _read_results(first)
+    local values = {}
+    for slot = first, _result_top-1 do
+        values[slot-first+1] = _registers[slot]
+    end
+    return _result_unpack(values, 1, _result_top-first)
+end
+_registers[0] = game
+_registers[2] = "ReplicatedStorage"
+_registers[1] = _registers[0]
+_registers[0] = _registers[1]:GetService(_registers[2])
+_result_top = 14
+_registers[1] = require
+_registers[2] = _registers[0]["Shared"]
+_registers[2] = _registers[2]["ArenaSeason"]
+_registers[1] = _registers[1](_registers[2])
+_result_top = 14
+_registers[2] = require
+_registers[3] = _registers[0]["Shared"]
+_registers[3] = _registers[3]["Defs"]
+_registers[2] = _registers[2](_registers[3])
+_result_top = 14
+_registers[0] = {}
+_registers[3] = 10
+_registers[0]["Max"] = _registers[3]
+_registers[3] = {}
+_registers[4] = 0
+_registers[5] = 30
+_registers[6] = 90
+_registers[7] = 180
+_registers[8] = 300
+_registers[9] = 450
+_registers[10] = 630
+_registers[11] = 840
+_registers[12] = 1140
+_registers[13] = 1500
+_registers[3][1] = _registers[4]
+_registers[3][2] = _registers[5]
+_registers[3][3] = _registers[6]
+_registers[3][4] = _registers[7]
+_registers[3][5] = _registers[8]
+_registers[3][6] = _registers[9]
+_registers[3][7] = _registers[10]
+_registers[3][8] = _registers[11]
+_registers[3][9] = _registers[12]
+_registers[3][10] = _registers[13]
+_registers[0]["Need"] = _registers[3]
+_registers[3] = 10
+_registers[0]["Tick"] = _registers[3]
+_registers[3] = 1
+_registers[0]["BossXp"] = _registers[3]
+_registers[3] = 5
+_registers[0]["RaidXp"] = _registers[3]
+_registers[3] = 5
+_registers[4] = 7
+_registers[0]["TitleAt"] = _registers[3]
+_registers[0]["BorderAt"] = _registers[4]
+_registers[3] = {}
+_registers[4] = {["gems"] = 5000.0}
+_registers[3][2] = _registers[4]
+_registers[4] = {["tokens"] = 50.0}
+_registers[3][3] = _registers[4]
+_registers[4] = {["gems"] = 15000.0}
+_registers[3][4] = _registers[4]
+_registers[4] = {["title"] = true}
+_registers[3][5] = _registers[4]
+_registers[4] = {["eggs"] = 3.0}
+_registers[3][6] = _registers[4]
+_registers[4] = {["border"] = true}
+_registers[3][7] = _registers[4]
+_registers[4] = {["gems"] = 25000.0}
+_registers[3][8] = _registers[4]
+_registers[4] = {["eggs"] = 5.0, ["scrolls"] = 0}
+_registers[5] = {["l"] = 10.0}
+_registers[4]["scrolls"] = _registers[5]
+_registers[3][9] = _registers[4]
+_registers[4] = {["title"] = true, ["border"] = true}
+_registers[3][10] = _registers[4]
+_registers[0]["Rewards"] = _registers[3]
+_registers[3] = {}
+_registers[4] = {["hp"] = 0.05, ["atk"] = 0.05}
+_registers[3][5] = _registers[4]
+_registers[4] = {["hp"] = 0.1, ["atk"] = 0.1, ["en"] = 0.03}
+_registers[3][10] = _registers[4]
+_registers[0]["Bonus"] = _registers[3]
+_registers[3] = {}
+_registers[4] = {}
+_registers[5] = "SURE-SHOT STORYTELLER"
+_registers[6] = "WARRIOR OF THE GREEN SEA"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["slinger"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "LAST OF THE BOWMEN"
+_registers[6] = "PRIDE OF THE SERAPH BOW"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["archer"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "ICE-COLD TRIGGER"
+_registers[6] = "VALKYRIE OF THE SUN"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["sniper"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "CRIMSON CROSSHAIR"
+_registers[6] = "PHOENIX THAT NEVER MISSES"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["scarlet"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE WANDERING STORM"
+_registers[6] = "GUNMAN WHO WON'T KILL"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["gunner"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "EYES OF THE HAWK"
+_registers[6] = "THE COLONEL'S RIGHT HAND"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["marksman"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "SIX-BULLET CAPTAIN"
+_registers[6] = "NEVER THE NUMBER FOUR"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["checker"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "LOOSE CANNON"
+_registers[6] = "QUEEN OF MAYHEM"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["rocket"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "ONE BLAST A DAY"
+_registers[6] = "GREATEST BLAST MAGE ALIVE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["witch"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "MAIDEN OF THE FROZEN WOOD"
+_registers[6] = "QUEEN OF ETERNAL FROST"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["frost"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "RAIN THAT FOLLOWS"
+_registers[6] = "DRAGON OF THE DEEP TIDE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["tide"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "ONE SNAP, ALL ASH"
+_registers[6] = "HERO OF THE INFERNO"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["flame"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "STREET-BRAWL DETECTIVE"
+_registers[6] = "HEIR OF THE DEMON KING"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["spirit"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "ARTIST OF THE BIG BANG"
+_registers[6] = "MASTERPIECE OF ONE MOMENT"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["clay"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "LAZIEST MAN AT LIGHT SPEED"
+_registers[6] = "THE ADMIRAL OF LIGHT"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["light"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE LONELY NUMBER ONE"
+_registers[6] = "LORD OF THE TWIN WOLVES"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["wolf"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE LOUDEST NINJA ALIVE"
+_registers[6] = "SAGE WHO NEVER GAVE UP"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["fox"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "LAST OF HIS CLAN"
+_registers[6] = "THE SHADOW WHO PROTECTS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["avenger"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "FREEST MAN ON THE SEA"
+_registers[6] = "THE LAUGHING SUN"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["rubber"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "HE WHO NEVER FINDS THE WAY"
+_registers[6] = "FUTURE GREATEST SWORDSMAN"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["swords3"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "EARTH'S HUNGRIEST HERO"
+_registers[6] = "WARRIOR BEYOND THE GODS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["spiky"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "PRINCE OF ALL WARRIORS"
+_registers[6] = "PRIDE THAT NEVER BOWS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["prince"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE ONE WHO PROTECTS"
+_registers[6] = "FANG THAT CUTS THE MOON"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["reaper"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "STRONGEST OF TODAY"
+_registers[6] = "ALONE AT THE TOP OF THE SKY"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["limitless"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE KINDEST BLADE"
+_registers[6] = "DANCER OF THE RISING SUN"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["sunblade"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE SLEEPING DEMON"
+_registers[6] = "DEMON WHO WALKS IN THE SUN"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["bamboo"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "BOY WHO SOUGHT FREEDOM"
+_registers[6] = "THE MARCH THAT WON'T STOP"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["titan"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE SPOTLESS CAPTAIN"
+_registers[6] = "STRONGEST SOLDIER ALIVE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["captain"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "HERO FOR A HOBBY"
+_registers[6] = "TOO STRONG TO HAVE FUN"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["bald"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "HEIR WHO WALKED AWAY"
+_registers[6] = "FASTER THAN LIGHTNING"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["assassin"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "MAN OF A THOUSAND TRICKS"
+_registers[6] = "FRIEND-KEEPER OF THE LEAF"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["masked"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "BROTHER IN THE SHADOWS"
+_registers[6] = "THE CROW WHO BORE IT ALL"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["crow"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "GHOST OF THE BATTLEFIELD"
+_registers[6] = "HE WHO DANCES ALONE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["warlord"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "CHILD OF THE DESERT"
+_registers[6] = "GUARDIAN OF THE SANDS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["sand"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "HANDS ARE FOR COOKING"
+_registers[6] = "FLAME-LEG GENTLEMAN"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["cook"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "BIG BROTHER OF FIRE"
+_registers[6] = "FLAME THAT LIVED FREE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["firefist"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "DOCTOR OF THE DEEP"
+_registers[6] = "HE WHO CUTS THE WORLD"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["surgeon"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE MAN WHO BET AN ARM"
+_registers[6] = "EMPEROR WHO ENDS WARS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["redhair"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE BLAZING HEART"
+_registers[6] = "THE FLAME THAT NEVER DIMS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["flamepillar"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "SLEEPING THUNDERCLAP"
+_registers[6] = "ONE STANCE, MASTERED"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["thunder"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "KING OF THE MOUNTAINS"
+_registers[6] = "LORD OF ALL BEASTS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["boar"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "SMILE THAT HIDES POISON"
+_registers[6] = "BUTTERFLY OF WISTERIA"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["butterfly"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE FOUR-ARMED CALAMITY"
+_registers[6] = "KING ABOVE ALL CURSES"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["curse"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "A COG THAT KEEPS TURNING"
+_registers[6] = "LOVED BY THE BLACK SPARK"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["brawler"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE FISHING-ROD KID"
+_registers[6] = "ALL OR NOTHING ROCK"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["hunter"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "WEAKEST HUNTER NO MORE"
+_registers[6] = "ARISE, KING OF SHADOWS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["shadow"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE END OF HOPE"
+_registers[6] = "DESPAIR MADE FLESH"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["despair"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "FANG OF THE LAST NIGHT"
+_registers[6] = "THE MOONLESS SKY ITSELF"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["moonfang"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "KNIVES OUT OF NOWHERE"
+_registers[6] = "KING OF THE STOPPED CLOCK"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["tyrant"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "LORD OF THE PALADINS"
+_registers[6] = "KING OF EVERY SOUL"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["soulking"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "FISTS OF HELLFIRE"
+_registers[6] = "THE UNCROWNED LIONESS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["lioness"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "PETAL WITH AN IRON FIST"
+_registers[6] = "HEALER OF A HUNDRED SEALS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["cherry"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE TIRED DOCTOR"
+_registers[6] = "ONLY ONE WHO CAN HEAL"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["rctdoc"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "SIX FLOWERS' KEEPER"
+_registers[6] = "SHE WHO REJECTS FATE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["rejector"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE GENTLE CAPTAIN"
+_registers[6] = "FIRST BLADE OF THE COURT"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["braid"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "MAIDEN OF THE SKY"
+_registers[6] = "LITTLE DRAGON OF THE WIND"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["skydragon"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "PRINCESS WHO WON'T GIVE UP"
+_registers[6] = "LIGHT OF A THOUSAND LIVES"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["goddess"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "COTTON CANDY LOVER"
+_registers[6] = "DOCTOR WHO CURES ANYTHING"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["reindeer"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "FLOWER OF THE ROYAL COURT"
+_registers[6] = "PRINCESS OF THE GARDEN"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["blossom"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE LITTLE BIRD"
+_registers[6] = "KEEPER OF THE OLDEST SEAL"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["sealer"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE KIND-HEARTED NUN"
+_registers[6] = "SAINT OF THE TWILIGHT"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["twilight"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "NOBODY DIES ON MY WATCH"
+_registers[6] = "DOCTOR WHO DEFIES DEATH"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["cleaver"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "CHILD OF THE GREEN STAR"
+_registers[6] = "GUARDIAN OF THE LOOKOUT"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["namek"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "DON'T ASK HER AGE"
+_registers[6] = "MASTER WITH A TRUE FORM"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["gemmaster"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "BOSS WITH A GOLDEN DREAM"
+_registers[6] = "THE END YOU NEVER REACH"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["golden"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "DON'T MOCK THE HAIR"
+_registers[6] = "THE UNBREAKABLE HEART"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["diamond"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "HE WHO HUNTS ONLY GOBLINS"
+_registers[6] = "THE ONE WHO LEAVES NONE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["slayer"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "DRAGON OF THE FIVE PEAKS"
+_registers[6] = "GOLDEN SCALES OF JUSTICE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["dragonsaint"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "HERO WITH NO SWORD"
+_registers[6] = "WRATH BEHIND THE SHIELD"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["shieldhero"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "KNIGHT WHO CAN'T LAND A HIT"
+_registers[6] = "SHIELD THAT ENJOYS IT"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["paladin"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "DREAM ABOVE ALL ELSE"
+_registers[6] = "WING THAT BLOTS THE SUN"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["hawk"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "HE WHO STRUGGLES ON"
+_registers[6] = "BLADE TOO BIG TO BE A SWORD"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["swordsman"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE BOY WITH NO MAGIC"
+_registers[6] = "FIVE-LEAF GRIMOIRE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["antimagic"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "CHOSEN BY THE WIND"
+_registers[6] = "FOUR-LEAF GRIMOIRE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["windspirit"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE THORN MAGE"
+_registers[6] = "CHILD OF THORNS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["elias"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE GIRL BEHIND THE MASK"
+_registers[6] = "CONQUEROR OF FLAMES"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["flamemask"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE SLIME WITH A NAME"
+_registers[6] = "DEMON LORD OF THE TEMPEST"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["tempest"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "SLEIGH BEGGY"
+_registers[6] = "THE DRAGON'S CURSE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["chise"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "KNIGHT OF THE MIST"
+_registers[6] = "LORD OF A THOUSAND BLADES"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["knight"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "PRIDE OF THE NOON SUN"
+_registers[6] = "THE ONE ABOVE ALL AT NOON"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["pride"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "HUNTER OF HEROES"
+_registers[6] = "MONSTER WHO SAVED A CHILD"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["herohunter"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "MASTER OF THE GREAT TOMB"
+_registers[6] = "SUPREME BEING OF DEATH"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["sorcerer"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "FIRST OF THE GUARDIANS"
+_registers[6] = "DEVOTION IN BLACK ARMOR"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["overseer"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "MAIDEN OF THE CRIMSON MOON"
+_registers[6] = "LANCE THAT DRINKS BLOOD"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["valkyrie"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "SCHEMER OF THE SEVENTH FLOOR"
+_registers[6] = "EMPEROR OF HELLFIRE"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["archdevil"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "HERO WITH A DEVIL'S GRIN"
+_registers[6] = "SAVIOR OF ALL CREATION"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["firefoot"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "COMMANDER OF ASH"
+_registers[6] = "HE WHO STOPS TIME ITSELF"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["ashknight"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "COUNTING EVERY SECOND"
+_registers[6] = "SCIENCE CONQUERS ALL"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["scientist"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "PARTY-TRICK GODDESS"
+_registers[6] = "GODDESS OF PURE WATERS"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["watergod"] = _registers[4]
+_registers[4] = {}
+_registers[5] = "THE SMILE THAT SAVES"
+_registers[6] = "NUMBER ONE, FOREVER"
+_registers[4][1] = _registers[5]
+_registers[4][2] = _registers[6]
+_registers[3]["herox"] = _registers[4]
+_registers[0]["Titles"] = _registers[3]
+_registers[3] = table["freeze"]
+_registers[4] = {}
+_registers[3] = _registers[3](_registers[4])
+_result_top = 14
+_registers[4] = function(arg0, arg1)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 9
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[1] = arg1
+    if _next_pc <= 0 then
+        _registers[2] = false
+    end
+    if _next_pc <= 1 then
+    end
+    if _next_pc <= 2 then
+        _registers[4] = _registers[0]
+    end
+    if _next_pc <= 3 then
+        _registers[3] = type
+    end
+    if _next_pc <= 5 then
+        _registers[3] = _registers[3](_registers[4])
+        _result_top = 9
+    end
+    if _next_pc <= 6 then
+        if not (_registers[3] == "table") then
+            _next_pc = 10
+        end
+    end
+    if _next_pc <= 8 then
+        _registers[2] = _registers[0]["bond"]
+    end
+    if _next_pc <= 10 then
+    end
+    if _next_pc <= 11 then
+        _registers[5] = _registers[2]
+    end
+    if _next_pc <= 12 then
+        _registers[4] = type
+    end
+    if _next_pc <= 14 then
+        _registers[4] = _registers[4](_registers[5])
+        _result_top = 9
+    end
+    if _next_pc <= 15 then
+        if not (_registers[4] == "table") then
+            _next_pc = 34
+        end
+    end
+    if _next_pc <= 17 then
+        _registers[4] = 0
+    end
+    if _next_pc <= 18 then
+        _registers[8] = _registers[2][_registers[1]]
+    end
+    if _next_pc <= 19 then
+    end
+    if _next_pc <= 20 then
+        _registers[7] = tonumber
+    end
+    if _next_pc <= 22 then
+        _registers[7] = _registers[7](_registers[8])
+        _result_top = 9
+    end
+    if _next_pc <= 23 then
+        _registers[6] = (_registers[7] or 0.0)
+    end
+    if _next_pc <= 24 then
+    end
+    if _next_pc <= 25 then
+        _registers[5] = math["floor"]
+    end
+    if _next_pc <= 27 then
+        _registers[5] = _registers[5](_registers[6])
+        _result_top = 9
+    end
+    if _next_pc <= 28 then
+    end
+    if _next_pc <= 30 then
+        _registers[3] = math["max"]
+    end
+    if _next_pc <= 32 then
+        _registers[3] = _registers[3](_registers[4], _registers[5])
+        _result_top = 9
+    end
+    if _next_pc <= 33 then
+        if _registers[3] then
+            _next_pc = 35
+        end
+    end
+    if _next_pc <= 34 then
+        _registers[3] = 0
+    end
+    if _next_pc <= 35 then
+        return _registers[3]
+    end
+end
+_registers[0]["Xp"] = _registers[4]
+do
+    local _captures = {}
+    _registers[4] = (function(_upvalues)
+    return function(arg0)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 7
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    if _next_pc <= 0 then
+        _registers[1] = 1
+    end
+    if _next_pc <= 1 then
+        _registers[4] = 2
+    end
+    if _next_pc <= 2 then
+        _registers[2] = _upvalues[0][1]
+    end
+    if _next_pc <= 3 then
+        _registers[2] = _registers[2]["Max"]
+    end
+    if _next_pc <= 5 then
+        _registers[3] = 1
+    end
+    if _next_pc <= 6 then
+        do
+            for _for_check_6 = _registers[4], _registers[2], _registers[3] do break end
+            if _registers[2] ~= (_registers[2] + 0) then _registers[2] = _registers[2] + 0 end
+            if _registers[3] ~= (_registers[3] + 0) then _registers[3] = _registers[3] + 0 end
+            if _registers[4] ~= (_registers[4] + 0) then _registers[4] = _registers[4] + 0 end
+            local _for_entered_6 = false
+            for _for_index_6 = _registers[4], _registers[2], _registers[3] do
+                _next_pc = 7
+                _for_entered_6 = true
+                _registers[4] = _for_index_6
+                if _next_pc <= 7 then
+                    _registers[6] = _upvalues[0][1]
+                end
+                if _next_pc <= 8 then
+                    _registers[6] = _registers[6]["Need"]
+                end
+                if _next_pc <= 10 then
+                    _registers[5] = _registers[6][_registers[4]]
+                end
+                if _next_pc <= 11 then
+                    if not (_registers[5] <= _registers[0]) then
+                        _next_pc = 14
+                    end
+                end
+                if _next_pc <= 13 then
+                    _registers[1] = _registers[4]
+                end
+                _registers[4] = _for_index_6 + _registers[3]
+            end
+            if not _for_entered_6 then _next_pc = 15 end
+        end
+    end
+    if _next_pc <= 15 then
+        return _registers[1]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[0]}
+end
+_registers[0]["Level"] = _registers[4]
+do
+    local _captures = {}
+    _registers[4] = (function(_upvalues)
+    return function(arg0, arg1)
+    local _registers = {}
+    local _result_top = 6
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[1] = arg1
+    _registers[2] = _upvalues[0][1]
+    _registers[2] = _registers[2]["Level"]
+    _registers[3] = _upvalues[0][1]
+    _registers[3] = _registers[3]["Xp"]
+    _registers[4] = _registers[0]
+    _registers[5] = _registers[1]
+    _store_results(3, _registers[3](_registers[4], _registers[5]))
+    _store_results(2, _registers[2](_read_results(3)))
+    return _read_results(2)
+end
+end)(_captures)
+    _captures[0] = {_registers[0]}
+end
+_registers[0]["LevelOf"] = _registers[4]
+do
+    local _captures = {}
+    _registers[4] = (function(_upvalues)
+    return function(arg0, arg1)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 10
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[1] = arg1
+    if _next_pc <= 0 then
+        _registers[2] = _upvalues[0][1]
+    end
+    if _next_pc <= 1 then
+        _registers[2] = _registers[2]["Xp"]
+    end
+    if _next_pc <= 3 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 4 then
+        _registers[4] = _registers[1]
+    end
+    if _next_pc <= 5 then
+        _registers[2] = _registers[2](_registers[3], _registers[4])
+        _result_top = 10
+    end
+    if _next_pc <= 7 then
+        _registers[3] = _upvalues[0][1]
+    end
+    if _next_pc <= 8 then
+        _registers[3] = _registers[3]["Level"]
+    end
+    if _next_pc <= 10 then
+        _registers[4] = _registers[2]
+    end
+    if _next_pc <= 11 then
+        _registers[3] = _registers[3](_registers[4])
+        _result_top = 10
+    end
+    if _next_pc <= 13 then
+        _registers[4] = _upvalues[0][1]
+    end
+    if _next_pc <= 14 then
+        _registers[4] = _registers[4]["Max"]
+    end
+    if _next_pc <= 16 then
+        if not (_registers[4] <= _registers[3]) then
+            _next_pc = 22
+        end
+    end
+    if _next_pc <= 18 then
+        _registers[4] = _registers[3]
+    end
+    if _next_pc <= 19 then
+        _registers[5] = 0
+    end
+    if _next_pc <= 20 then
+        _registers[6] = nil
+    end
+    if _next_pc <= 21 then
+        return _registers[4], _registers[5], _registers[6]
+    end
+    if _next_pc <= 22 then
+        _registers[4] = _registers[3]
+    end
+    if _next_pc <= 23 then
+        _registers[7] = _upvalues[0][1]
+    end
+    if _next_pc <= 24 then
+        _registers[7] = _registers[7]["Need"]
+    end
+    if _next_pc <= 26 then
+        _registers[6] = _registers[7][_registers[3]]
+    end
+    if _next_pc <= 27 then
+        _registers[5] = (_registers[2] - _registers[6])
+    end
+    if _next_pc <= 28 then
+        _registers[8] = _upvalues[0][1]
+    end
+    if _next_pc <= 29 then
+        _registers[8] = _registers[8]["Need"]
+    end
+    if _next_pc <= 31 then
+        _registers[9] = (_registers[3] + 1.0)
+    end
+    if _next_pc <= 32 then
+        _registers[7] = _registers[8][_registers[9]]
+    end
+    if _next_pc <= 33 then
+        _registers[9] = _upvalues[0][1]
+    end
+    if _next_pc <= 34 then
+        _registers[9] = _registers[9]["Need"]
+    end
+    if _next_pc <= 36 then
+        _registers[8] = _registers[9][_registers[3]]
+    end
+    if _next_pc <= 37 then
+        _registers[6] = (_registers[7] - _registers[8])
+    end
+    if _next_pc <= 38 then
+        return _registers[4], _registers[5], _registers[6]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[0]}
+end
+_registers[0]["Progress"] = _registers[4]
+do
+    local _captures = {}
+    _registers[4] = (function(_upvalues)
+    return function(arg0)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 8
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    if _next_pc <= 0 then
+        _registers[1] = 0
+    end
+    if _next_pc <= 1 then
+        _registers[2] = _upvalues[0][1]
+    end
+    if _next_pc <= 2 then
+        _registers[3] = pairs
+    end
+    if _next_pc <= 4 then
+        _registers[4] = _upvalues[1][1]
+    end
+    if _next_pc <= 5 then
+        _registers[4] = _registers[4]["Bonus"]
+    end
+    if _next_pc <= 7 then
+        _registers[3], _registers[4], _registers[5] = _registers[3](_registers[4])
+        _result_top = 8
+    end
+    if _next_pc <= 9 then
+        for _for_value_9_0, _for_value_9_1 in _registers[3], _registers[4], _registers[5] do
+            _next_pc = 10
+            _registers[6] = _for_value_9_0
+            _registers[7] = _for_value_9_1
+            _registers[5] = _for_value_9_0
+            if _next_pc <= 10 then
+                if not (_registers[6] <= _registers[0]) then
+                    _next_pc = 16
+                end
+            end
+            if _next_pc <= 12 then
+                if not (_registers[1] < _registers[6]) then
+                    _next_pc = 16
+                end
+            end
+            if _next_pc <= 14 then
+                _registers[1] = _registers[6]
+            end
+            if _next_pc <= 15 then
+                _registers[2] = _registers[7]
+            end
+        end
+    end
+    if _next_pc <= 18 then
+        return _registers[2]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[3]}
+    _captures[1] = {_registers[0]}
+end
+_registers[0]["BonusAt"] = _registers[4]
+do
+    local _captures = {}
+    _registers[4] = (function(_upvalues)
+    return function(arg0, arg1)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 6
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[1] = arg1
+    if _next_pc <= 0 then
+    end
+    if _next_pc <= 1 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 2 then
+        _registers[2] = type
+    end
+    if _next_pc <= 4 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 6
+    end
+    if _next_pc <= 5 then
+        if not (_registers[2] == "table") then
+            _next_pc = 20
+        end
+    end
+    if _next_pc <= 7 then
+        _registers[3] = _registers[0]["bond"]
+    end
+    if _next_pc <= 9 then
+    end
+    if _next_pc <= 10 then
+        _registers[2] = type
+    end
+    if _next_pc <= 12 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 6
+    end
+    if _next_pc <= 13 then
+        if not (_registers[2] == "table") then
+            _next_pc = 20
+        end
+    end
+    if _next_pc <= 15 then
+        _registers[3] = _registers[0]["bond"]
+    end
+    if _next_pc <= 17 then
+        _registers[2] = _registers[3][_registers[1]]
+    end
+    if _next_pc <= 18 then
+        if not (_registers[2] == nil) then
+            _next_pc = 22
+        end
+    end
+    if _next_pc <= 20 then
+        _registers[2] = _upvalues[0][1]
+    end
+    if _next_pc <= 21 then
+        return _registers[2]
+    end
+    if _next_pc <= 22 then
+        _registers[2] = _upvalues[1][1]
+    end
+    if _next_pc <= 23 then
+        _registers[2] = _registers[2]["BonusAt"]
+    end
+    if _next_pc <= 25 then
+        _registers[3] = _upvalues[1][1]
+    end
+    if _next_pc <= 26 then
+        _registers[3] = _registers[3]["LevelOf"]
+    end
+    if _next_pc <= 28 then
+        _registers[4] = _registers[0]
+    end
+    if _next_pc <= 29 then
+        _registers[5] = _registers[1]
+    end
+    if _next_pc <= 30 then
+        _store_results(3, _registers[3](_registers[4], _registers[5]))
+    end
+    if _next_pc <= 31 then
+        _store_results(2, _registers[2](_read_results(3)))
+    end
+    if _next_pc <= 32 then
+        return _read_results(2)
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[3]}
+    _captures[1] = {_registers[0]}
+end
+_registers[0]["StatsOf"] = _registers[4]
+do
+    local _captures = {}
+    _registers[4] = (function(_upvalues)
+    return function(arg0, arg1, arg2)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 14
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[1] = arg1
+    _registers[2] = arg2
+    if _next_pc <= 0 then
+        _registers[4] = _registers[0]["bond"]
+    end
+    if _next_pc <= 2 then
+    end
+    if _next_pc <= 3 then
+        _registers[3] = type
+    end
+    if _next_pc <= 5 then
+        _registers[3] = _registers[3](_registers[4])
+        _result_top = 14
+    end
+    if _next_pc <= 6 then
+        if (_registers[3] == "table") then
+            _next_pc = 12
+        end
+    end
+    if _next_pc <= 8 then
+        _registers[3] = {}
+    end
+    if _next_pc <= 10 then
+        _registers[0]["bond"] = _registers[3]
+    end
+    if _next_pc <= 12 then
+        _registers[3] = _upvalues[0][1]
+    end
+    if _next_pc <= 13 then
+        _registers[3] = _registers[3]["Xp"]
+    end
+    if _next_pc <= 15 then
+        _registers[4] = _registers[0]
+    end
+    if _next_pc <= 16 then
+        _registers[5] = _registers[1]
+    end
+    if _next_pc <= 17 then
+        _registers[3] = _registers[3](_registers[4], _registers[5])
+        _result_top = 14
+    end
+    if _next_pc <= 19 then
+        _registers[5] = _upvalues[0][1]
+    end
+    if _next_pc <= 20 then
+        _registers[5] = _registers[5]["Need"]
+    end
+    if _next_pc <= 22 then
+        _registers[6] = _upvalues[0][1]
+    end
+    if _next_pc <= 23 then
+        _registers[6] = _registers[6]["Max"]
+    end
+    if _next_pc <= 25 then
+        _registers[4] = _registers[5][_registers[6]]
+    end
+    if _next_pc <= 26 then
+        if not (_registers[4] <= _registers[3]) then
+            _next_pc = 31
+        end
+    end
+    if _next_pc <= 28 then
+        _registers[5] = _registers[3]
+    end
+    if _next_pc <= 29 then
+        _registers[6] = nil
+    end
+    if _next_pc <= 30 then
+        return _registers[5], _registers[6]
+    end
+    if _next_pc <= 31 then
+        _registers[9] = 0
+    end
+    if _next_pc <= 32 then
+    end
+    if _next_pc <= 33 then
+        _registers[11] = _registers[2]
+    end
+    if _next_pc <= 34 then
+        _registers[10] = math["floor"]
+    end
+    if _next_pc <= 36 then
+        _registers[10] = _registers[10](_registers[11])
+        _result_top = 14
+    end
+    if _next_pc <= 37 then
+    end
+    if _next_pc <= 39 then
+        _registers[8] = math["max"]
+    end
+    if _next_pc <= 41 then
+        _registers[8] = _registers[8](_registers[9], _registers[10])
+        _result_top = 14
+    end
+    if _next_pc <= 42 then
+        _registers[7] = (_registers[3] + _registers[8])
+    end
+    if _next_pc <= 43 then
+    end
+    if _next_pc <= 45 then
+        _registers[6] = _registers[4]
+    end
+    if _next_pc <= 46 then
+        _registers[5] = math["min"]
+    end
+    if _next_pc <= 48 then
+        _registers[5] = _registers[5](_registers[6], _registers[7])
+        _result_top = 14
+    end
+    if _next_pc <= 49 then
+        _registers[6] = _registers[0]["bond"]
+    end
+    if _next_pc <= 51 then
+        _registers[6][_registers[1]] = _registers[5]
+    end
+    if _next_pc <= 52 then
+        _registers[8] = _upvalues[0][1]
+    end
+    if _next_pc <= 53 then
+        _registers[8] = _registers[8]["Level"]
+    end
+    if _next_pc <= 55 then
+        _registers[9] = _registers[3]
+    end
+    if _next_pc <= 56 then
+        _registers[8] = _registers[8](_registers[9])
+        _result_top = 14
+    end
+    if _next_pc <= 58 then
+        _registers[6] = _registers[8]
+    end
+    if _next_pc <= 59 then
+        _registers[7] = _upvalues[0][1]
+    end
+    if _next_pc <= 60 then
+        _registers[7] = _registers[7]["Level"]
+    end
+    if _next_pc <= 62 then
+        _registers[8] = _registers[5]
+    end
+    if _next_pc <= 63 then
+        _registers[7] = _registers[7](_registers[8])
+        _result_top = 14
+    end
+    if _next_pc <= 65 then
+        if not (_registers[6] < _registers[7]) then
+            _next_pc = 84
+        end
+    end
+    if _next_pc <= 67 then
+        _registers[4] = {}
+    end
+    if _next_pc <= 69 then
+        _registers[10] = (_registers[6] + 1.0)
+    end
+    if _next_pc <= 70 then
+        _registers[8] = _registers[7]
+    end
+    if _next_pc <= 71 then
+        _registers[9] = 1
+    end
+    if _next_pc <= 72 then
+        do
+            for _for_check_72 = _registers[10], _registers[8], _registers[9] do break end
+            if _registers[8] ~= (_registers[8] + 0) then _registers[8] = _registers[8] + 0 end
+            if _registers[9] ~= (_registers[9] + 0) then _registers[9] = _registers[9] + 0 end
+            if _registers[10] ~= (_registers[10] + 0) then _registers[10] = _registers[10] + 0 end
+            local _for_entered_72 = false
+            for _for_index_72 = _registers[10], _registers[8], _registers[9] do
+                _next_pc = 73
+                _for_entered_72 = true
+                _registers[10] = _for_index_72
+                if _next_pc <= 73 then
+                end
+                if _next_pc <= 75 then
+                    _registers[12] = _registers[4]
+                end
+                if _next_pc <= 76 then
+                    _registers[13] = _registers[10]
+                end
+                if _next_pc <= 77 then
+                    _registers[11] = table["insert"]
+                end
+                if _next_pc <= 79 then
+                    _registers[11](_registers[12], _registers[13])
+                    _result_top = 14
+                end
+                _registers[10] = _for_index_72 + _registers[9]
+            end
+            if not _for_entered_72 then _next_pc = 81 end
+        end
+    end
+    if _next_pc <= 81 then
+        _registers[8] = _registers[5]
+    end
+    if _next_pc <= 82 then
+        _registers[9] = _registers[4]
+    end
+    if _next_pc <= 83 then
+        return _registers[8], _registers[9]
+    end
+    if _next_pc <= 84 then
+        _registers[8] = _registers[5]
+    end
+    if _next_pc <= 85 then
+        _registers[9] = nil
+    end
+    if _next_pc <= 86 then
+        return _registers[8], _registers[9]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[0]}
+end
+_registers[0]["Add"] = _registers[4]
+do
+    local _captures = {}
+    _registers[4] = (function(_upvalues)
+    return function(arg0)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 11
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    if _next_pc <= 0 then
+        _registers[1] = 0
+    end
+    if _next_pc <= 1 then
+        _registers[2] = pairs
+    end
+    if _next_pc <= 3 then
+    end
+    if _next_pc <= 4 then
+        _registers[6] = _registers[0]
+    end
+    if _next_pc <= 5 then
+        _registers[5] = type
+    end
+    if _next_pc <= 7 then
+        _registers[5] = _registers[5](_registers[6])
+        _result_top = 11
+    end
+    if _next_pc <= 8 then
+        if not (_registers[5] == "table") then
+            _next_pc = 21
+        end
+    end
+    if _next_pc <= 10 then
+        _registers[6] = _registers[0]["bond"]
+    end
+    if _next_pc <= 12 then
+    end
+    if _next_pc <= 13 then
+        _registers[5] = type
+    end
+    if _next_pc <= 15 then
+        _registers[5] = _registers[5](_registers[6])
+        _result_top = 11
+    end
+    if _next_pc <= 16 then
+        if not (_registers[5] == "table") then
+            _next_pc = 21
+        end
+    end
+    if _next_pc <= 18 then
+        _registers[3] = _registers[0]["bond"]
+    end
+    if _next_pc <= 20 then
+        if _registers[3] then
+            _next_pc = 23
+        end
+    end
+    if _next_pc <= 21 then
+        _registers[3] = {}
+    end
+    if _next_pc <= 23 then
+        _registers[2], _registers[3], _registers[4] = _registers[2](_registers[3])
+        _result_top = 11
+    end
+    if _next_pc <= 25 then
+        for _for_value_25_0, _for_value_25_1 in _registers[2], _registers[3], _registers[4] do
+            _next_pc = 26
+            _registers[5] = _for_value_25_0
+            _registers[6] = _for_value_25_1
+            _registers[4] = _for_value_25_0
+            if _next_pc <= 26 then
+                _registers[8] = _upvalues[0][1]
+            end
+            if _next_pc <= 27 then
+                _registers[8] = _registers[8]["Chars"]
+            end
+            if _next_pc <= 29 then
+                _registers[7] = _registers[8][_registers[5]]
+            end
+            if _next_pc <= 30 then
+                if not _registers[7] then
+                    _next_pc = 54
+                end
+            end
+            if _next_pc <= 31 then
+                _registers[8] = _upvalues[0][1]
+            end
+            if _next_pc <= 32 then
+                _registers[8] = _registers[8]["Chars"]
+            end
+            if _next_pc <= 34 then
+                _registers[7] = _registers[8][_registers[5]]
+            end
+            if _next_pc <= 35 then
+                _registers[7] = _registers[7]["test"]
+            end
+            if _next_pc <= 37 then
+                if _registers[7] then
+                    _next_pc = 54
+                end
+            end
+            if _next_pc <= 38 then
+            end
+            if _next_pc <= 39 then
+                _registers[9] = _registers[6]
+            end
+            if _next_pc <= 40 then
+                _registers[8] = tonumber
+            end
+            if _next_pc <= 42 then
+                _registers[8] = _registers[8](_registers[9])
+                _result_top = 11
+            end
+            if _next_pc <= 43 then
+                _registers[7] = (_registers[8] or 0.0)
+            end
+            if _next_pc <= 44 then
+                _registers[9] = _upvalues[1][1]
+            end
+            if _next_pc <= 45 then
+                _registers[9] = _registers[9]["Need"]
+            end
+            if _next_pc <= 47 then
+                _registers[10] = _upvalues[1][1]
+            end
+            if _next_pc <= 48 then
+                _registers[10] = _registers[10]["Max"]
+            end
+            if _next_pc <= 50 then
+                _registers[8] = _registers[9][_registers[10]]
+            end
+            if _next_pc <= 51 then
+                if not (_registers[8] <= _registers[7]) then
+                    _next_pc = 54
+                end
+            end
+            if _next_pc <= 53 then
+                _registers[1] = (_registers[1] + 1.0)
+            end
+        end
+    end
+    if _next_pc <= 56 then
+        return _registers[1]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[2]}
+    _captures[1] = {_registers[0]}
+end
+_registers[0]["MaxCount"] = _registers[4]
+do
+    local _captures = {}
+    _registers[4] = (function(_upvalues)
+    return function(arg0, arg1)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 13
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[1] = arg1
+    if _next_pc <= 0 then
+    end
+    if _next_pc <= 1 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 2 then
+        _registers[2] = type
+    end
+    if _next_pc <= 4 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 13
+    end
+    if _next_pc <= 5 then
+        if not (_registers[2] == "table") then
+            _next_pc = 14
+        end
+    end
+    if _next_pc <= 7 then
+    end
+    if _next_pc <= 8 then
+        _registers[3] = _registers[1]
+    end
+    if _next_pc <= 9 then
+        _registers[2] = type
+    end
+    if _next_pc <= 11 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 13
+    end
+    if _next_pc <= 12 then
+        if (_registers[2] == "table") then
+            _next_pc = 16
+        end
+    end
+    if _next_pc <= 14 then
+        _registers[2] = nil
+    end
+    if _next_pc <= 15 then
+        return _registers[2]
+    end
+    if _next_pc <= 16 then
+        _registers[3] = _upvalues[0][1]
+    end
+    if _next_pc <= 17 then
+        _registers[3] = _registers[3]["Need"]
+    end
+    if _next_pc <= 19 then
+        _registers[4] = _upvalues[0][1]
+    end
+    if _next_pc <= 20 then
+        _registers[4] = _registers[4]["Max"]
+    end
+    if _next_pc <= 22 then
+        _registers[2] = _registers[3][_registers[4]]
+    end
+    if _next_pc <= 23 then
+        _registers[5] = _registers[0]["bondOn"]
+    end
+    if _next_pc <= 25 then
+    end
+    if _next_pc <= 26 then
+        _registers[4] = type
+    end
+    if _next_pc <= 28 then
+        _registers[4] = _registers[4](_registers[5])
+        _result_top = 13
+    end
+    if _next_pc <= 29 then
+        if not (_registers[4] == "string") then
+            _next_pc = 34
+        end
+    end
+    if _next_pc <= 31 then
+        _registers[3] = _registers[0]["bondOn"]
+    end
+    if _next_pc <= 33 then
+        if _registers[3] then
+            _next_pc = 35
+        end
+    end
+    if _next_pc <= 34 then
+        _registers[3] = nil
+    end
+    if _next_pc <= 35 then
+        _registers[4] = nil
+    end
+    if _next_pc <= 36 then
+        _registers[5] = ipairs
+    end
+    if _next_pc <= 38 then
+        _registers[6] = _registers[1]
+    end
+    if _next_pc <= 39 then
+        _registers[5], _registers[6], _registers[7] = _registers[5](_registers[6])
+        _result_top = 13
+    end
+    if _next_pc <= 41 then
+        for _for_value_41_0, _for_value_41_1 in _registers[5], _registers[6], _registers[7] do
+            _next_pc = 42
+            _registers[8] = _for_value_41_0
+            _registers[9] = _for_value_41_1
+            _registers[7] = _for_value_41_0
+            if _next_pc <= 42 then
+            end
+            if _next_pc <= 43 then
+                _registers[11] = _registers[9]
+            end
+            if _next_pc <= 44 then
+                _registers[10] = type
+            end
+            if _next_pc <= 46 then
+                _registers[10] = _registers[10](_registers[11])
+                _result_top = 13
+            end
+            if _next_pc <= 47 then
+                if not (_registers[10] == "string") then
+                    _next_pc = 80
+                end
+            end
+            if _next_pc <= 49 then
+                _registers[11] = _upvalues[1][1]
+            end
+            if _next_pc <= 50 then
+                _registers[11] = _registers[11]["Chars"]
+            end
+            if _next_pc <= 52 then
+                _registers[10] = _registers[11][_registers[9]]
+            end
+            if _next_pc <= 53 then
+                if not _registers[10] then
+                    _next_pc = 80
+                end
+            end
+            if _next_pc <= 54 then
+                _registers[11] = _registers[0]["owned"]
+            end
+            if _next_pc <= 56 then
+            end
+            if _next_pc <= 57 then
+                _registers[10] = type
+            end
+            if _next_pc <= 59 then
+                _registers[10] = _registers[10](_registers[11])
+                _result_top = 13
+            end
+            if _next_pc <= 60 then
+                if not (_registers[10] == "table") then
+                    _next_pc = 80
+                end
+            end
+            if _next_pc <= 62 then
+                _registers[11] = _registers[0]["owned"]
+            end
+            if _next_pc <= 64 then
+                _registers[10] = _registers[11][_registers[9]]
+            end
+            if _next_pc <= 65 then
+                if (_registers[10] == nil) then
+                    _next_pc = 80
+                end
+            end
+            if _next_pc <= 67 then
+                _registers[10] = _upvalues[0][1]
+            end
+            if _next_pc <= 68 then
+                _registers[10] = _registers[10]["Xp"]
+            end
+            if _next_pc <= 70 then
+                _registers[11] = _registers[0]
+            end
+            if _next_pc <= 71 then
+                _registers[12] = _registers[9]
+            end
+            if _next_pc <= 72 then
+                _registers[10] = _registers[10](_registers[11], _registers[12])
+                _result_top = 13
+            end
+            if _next_pc <= 74 then
+                if not (_registers[10] < _registers[2]) then
+                    _next_pc = 80
+                end
+            end
+            if _next_pc <= 76 then
+                if not (_registers[9] == _registers[3]) then
+                    _next_pc = 79
+                end
+            end
+            if _next_pc <= 78 then
+                return _registers[9]
+            end
+            if _next_pc <= 79 then
+                _registers[4] = (_registers[4] or _registers[9])
+            end
+        end
+    end
+    if _next_pc <= 82 then
+        return _registers[4]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[0]}
+    _captures[1] = {_registers[2]}
+end
+_registers[0]["Focus"] = _registers[4]
+do
+    local _captures = {}
+    _registers[4] = (function(_upvalues)
+    return function(arg0)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 5
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    if _next_pc <= 0 then
+    end
+    if _next_pc <= 1 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 2 then
+        _registers[2] = type
+    end
+    if _next_pc <= 4 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 5
+    end
+    if _next_pc <= 5 then
+        if not (_registers[2] == "string") then
+            _next_pc = 14
+        end
+    end
+    if _next_pc <= 7 then
+        _registers[1] = string["match"]
+    end
+    if _next_pc <= 9 then
+        _registers[2] = _registers[0]
+    end
+    if _next_pc <= 10 then
+        _registers[3] = "^bond:([%w_]+)$"
+    end
+    if _next_pc <= 11 then
+        _registers[1] = _registers[1](_registers[2], _registers[3])
+        _result_top = 5
+    end
+    if _next_pc <= 13 then
+        if _registers[1] then
+            _next_pc = 15
+        end
+    end
+    if _next_pc <= 14 then
+        _registers[1] = nil
+    end
+    if _next_pc <= 15 then
+        if not _registers[1] then
+            _next_pc = 23
+        end
+    end
+    if _next_pc <= 16 then
+        _registers[4] = _upvalues[0][1]
+    end
+    if _next_pc <= 17 then
+        _registers[4] = _registers[4]["Chars"]
+    end
+    if _next_pc <= 19 then
+        _registers[3] = _registers[4][_registers[1]]
+    end
+    if _next_pc <= 20 then
+        if not _registers[3] then
+            _next_pc = 23
+        end
+    end
+    if _next_pc <= 21 then
+        _registers[2] = _registers[1]
+    end
+    if _next_pc <= 22 then
+        if _registers[2] then
+            _next_pc = 24
+        end
+    end
+    if _next_pc <= 23 then
+        _registers[2] = nil
+    end
+    if _next_pc <= 24 then
+        return _registers[2]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[2]}
+end
+_registers[5] = function(arg0)
+    local _registers = {}
+    local _result_top = 5
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[2] = "bond:"
+    _registers[4] = _registers[0]
+    _registers[3] = tostring
+    _registers[3] = _registers[3](_registers[4])
+    _result_top = 5
+    _registers[1] = (_registers[2] .. _registers[3])
+    return _registers[1]
+end
+_registers[0]["Id"] = _registers[5]
+do
+    local _captures = {}
+    _registers[5] = (function(_upvalues)
+    return function(arg0, arg1)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 8
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[1] = arg1
+    if _next_pc <= 0 then
+        _registers[3] = _upvalues[0][1]
+    end
+    if _next_pc <= 1 then
+        _registers[3] = _registers[3]["Form"]
+    end
+    if _next_pc <= 3 then
+        _registers[4] = _registers[0]
+    end
+    if _next_pc <= 4 then
+        if (_registers[1] == true) then
+            _next_pc = 7
+        end
+    end
+    if _next_pc <= 6 then
+        _registers[5] = false
+        _next_pc = 8
+    end
+    if _next_pc <= 7 then
+        _registers[5] = true
+    end
+    if _next_pc <= 8 then
+    end
+    if _next_pc <= 9 then
+        _registers[2] = pcall
+    end
+    if _next_pc <= 11 then
+        _registers[2], _registers[3] = _registers[2](_registers[3], _registers[4], _registers[5])
+        _result_top = 8
+    end
+    if _next_pc <= 12 then
+        _registers[4] = string["upper"]
+    end
+    if _next_pc <= 14 then
+        if not _registers[2] then
+            _next_pc = 25
+        end
+    end
+    if _next_pc <= 15 then
+    end
+    if _next_pc <= 16 then
+        _registers[7] = _registers[3]
+    end
+    if _next_pc <= 17 then
+        _registers[6] = type
+    end
+    if _next_pc <= 19 then
+        _registers[6] = _registers[6](_registers[7])
+        _result_top = 8
+    end
+    if _next_pc <= 20 then
+        if not (_registers[6] == "table") then
+            _next_pc = 25
+        end
+    end
+    if _next_pc <= 22 then
+        _registers[5] = _registers[3]["name"]
+    end
+    if _next_pc <= 24 then
+        if _registers[5] then
+            _next_pc = 42
+        end
+    end
+    if _next_pc <= 25 then
+        _registers[7] = _upvalues[0][1]
+    end
+    if _next_pc <= 26 then
+        _registers[7] = _registers[7]["Chars"]
+    end
+    if _next_pc <= 28 then
+        _registers[6] = _registers[7][_registers[0]]
+    end
+    if _next_pc <= 29 then
+        if not _registers[6] then
+            _next_pc = 37
+        end
+    end
+    if _next_pc <= 30 then
+        _registers[6] = _upvalues[0][1]
+    end
+    if _next_pc <= 31 then
+        _registers[6] = _registers[6]["Chars"]
+    end
+    if _next_pc <= 33 then
+        _registers[5] = _registers[6][_registers[0]]
+    end
+    if _next_pc <= 34 then
+        _registers[5] = _registers[5]["name"]
+    end
+    if _next_pc <= 36 then
+        if _registers[5] then
+            _next_pc = 42
+        end
+    end
+    if _next_pc <= 37 then
+    end
+    if _next_pc <= 38 then
+        _registers[6] = _registers[0]
+    end
+    if _next_pc <= 39 then
+        _registers[5] = tostring
+    end
+    if _next_pc <= 41 then
+        _registers[5] = _registers[5](_registers[6])
+        _result_top = 8
+    end
+    if _next_pc <= 42 then
+        _store_results(4, _registers[4](_registers[5]))
+    end
+    if _next_pc <= 43 then
+        return _read_results(4)
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[2]}
+end
+_registers[0]["Name"] = _registers[5]
+do
+    local _captures = {}
+    _registers[5] = (function(_upvalues)
+    return function(arg0, arg1, arg2)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 7
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[1] = arg1
+    _registers[2] = arg2
+    if _next_pc <= 0 then
+        _registers[4] = _upvalues[0][1]
+    end
+    if _next_pc <= 1 then
+        _registers[4] = _registers[4]["Titles"]
+    end
+    if _next_pc <= 3 then
+        _registers[3] = _registers[4][_registers[0]]
+    end
+    if _next_pc <= 4 then
+        if not _registers[3] then
+            _next_pc = 14
+        end
+    end
+    if _next_pc <= 5 then
+        _registers[5] = _upvalues[0][1]
+    end
+    if _next_pc <= 6 then
+        _registers[5] = _registers[5]["Max"]
+    end
+    if _next_pc <= 8 then
+        if not (_registers[5] <= _registers[1]) then
+            _next_pc = 12
+        end
+    end
+    if _next_pc <= 10 then
+        _registers[4] = _registers[3][2]
+    end
+    if _next_pc <= 11 then
+        if _registers[4] then
+            _next_pc = 13
+        end
+    end
+    if _next_pc <= 12 then
+        _registers[4] = _registers[3][1]
+    end
+    if _next_pc <= 13 then
+        return _registers[4]
+    end
+    if _next_pc <= 14 then
+        _registers[3] = _upvalues[0][1]
+    end
+    if _next_pc <= 15 then
+        _registers[3] = _registers[3]["Name"]
+    end
+    if _next_pc <= 17 then
+        _registers[4] = _registers[0]
+    end
+    if _next_pc <= 18 then
+        _registers[5] = _registers[2]
+    end
+    if _next_pc <= 19 then
+        _registers[3] = _registers[3](_registers[4], _registers[5])
+        _result_top = 7
+    end
+    if _next_pc <= 21 then
+        _registers[5] = _upvalues[0][1]
+    end
+    if _next_pc <= 22 then
+        _registers[5] = _registers[5]["Max"]
+    end
+    if _next_pc <= 24 then
+        if not (_registers[5] <= _registers[1]) then
+            _next_pc = 30
+        end
+    end
+    if _next_pc <= 26 then
+        _registers[5] = _registers[3]
+    end
+    if _next_pc <= 27 then
+        _registers[6] = " LEGEND"
+    end
+    if _next_pc <= 28 then
+        _registers[4] = (_registers[5] .. _registers[6])
+    end
+    if _next_pc <= 29 then
+        if _registers[4] then
+            _next_pc = 33
+        end
+    end
+    if _next_pc <= 30 then
+        _registers[5] = _registers[3]
+    end
+    if _next_pc <= 31 then
+        _registers[6] = "'S PARTNER"
+    end
+    if _next_pc <= 32 then
+        _registers[4] = (_registers[5] .. _registers[6])
+    end
+    if _next_pc <= 33 then
+        return _registers[4]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[0]}
+end
+_registers[0]["TitleText"] = _registers[5]
+do
+    local _captures = {}
+    _registers[5] = (function(_upvalues)
+    return function(arg0)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 6
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    if _next_pc <= 0 then
+        _registers[1] = false
+    end
+    if _next_pc <= 1 then
+    end
+    if _next_pc <= 2 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 3 then
+        _registers[2] = type
+    end
+    if _next_pc <= 5 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 6
+    end
+    if _next_pc <= 6 then
+        if not (_registers[2] == "table") then
+            _next_pc = 34
+        end
+    end
+    if _next_pc <= 8 then
+        _registers[2] = _registers[0]["title"]
+    end
+    if _next_pc <= 10 then
+    end
+    if _next_pc <= 11 then
+        _registers[5] = _registers[2]
+    end
+    if _next_pc <= 12 then
+        _registers[4] = type
+    end
+    if _next_pc <= 14 then
+        _registers[4] = _registers[4](_registers[5])
+        _result_top = 6
+    end
+    if _next_pc <= 15 then
+        if not (_registers[4] == "string") then
+            _next_pc = 24
+        end
+    end
+    if _next_pc <= 17 then
+        _registers[3] = string["match"]
+    end
+    if _next_pc <= 19 then
+        _registers[4] = _registers[2]
+    end
+    if _next_pc <= 20 then
+        _registers[5] = "^bond:([%w_]+)$"
+    end
+    if _next_pc <= 21 then
+        _registers[3] = _registers[3](_registers[4], _registers[5])
+        _result_top = 6
+    end
+    if _next_pc <= 23 then
+        if _registers[3] then
+            _next_pc = 25
+        end
+    end
+    if _next_pc <= 24 then
+        _registers[3] = nil
+    end
+    if _next_pc <= 25 then
+        if not _registers[3] then
+            _next_pc = 33
+        end
+    end
+    if _next_pc <= 26 then
+        _registers[5] = _upvalues[0][1]
+    end
+    if _next_pc <= 27 then
+        _registers[5] = _registers[5]["Chars"]
+    end
+    if _next_pc <= 29 then
+        _registers[4] = _registers[5][_registers[3]]
+    end
+    if _next_pc <= 30 then
+        if not _registers[4] then
+            _next_pc = 33
+        end
+    end
+    if _next_pc <= 31 then
+        _registers[1] = _registers[3]
+    end
+    if _next_pc <= 32 then
+        if _registers[1] then
+            _next_pc = 34
+        end
+    end
+    if _next_pc <= 33 then
+        _registers[1] = nil
+    end
+    if _next_pc <= 34 then
+        if not _registers[1] then
+            _next_pc = 86
+        end
+    end
+    if _next_pc <= 35 then
+        _registers[2] = _registers[0]["owned"]
+    end
+    if _next_pc <= 37 then
+        if not _registers[2] then
+            _next_pc = 86
+        end
+    end
+    if _next_pc <= 38 then
+        _registers[3] = _registers[0]["owned"]
+    end
+    if _next_pc <= 40 then
+        _registers[2] = _registers[3][_registers[1]]
+    end
+    if _next_pc <= 41 then
+        if (_registers[2] == nil) then
+            _next_pc = 86
+        end
+    end
+    if _next_pc <= 43 then
+        _registers[2] = _upvalues[1][1]
+    end
+    if _next_pc <= 44 then
+        _registers[2] = _registers[2]["LevelOf"]
+    end
+    if _next_pc <= 46 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 47 then
+        _registers[4] = _registers[1]
+    end
+    if _next_pc <= 48 then
+        _registers[2] = _registers[2](_registers[3], _registers[4])
+        _result_top = 6
+    end
+    if _next_pc <= 50 then
+        _registers[3] = _upvalues[1][1]
+    end
+    if _next_pc <= 51 then
+        _registers[3] = _registers[3]["TitleAt"]
+    end
+    if _next_pc <= 53 then
+        if not (_registers[3] <= _registers[2]) then
+            _next_pc = 86
+        end
+    end
+    if _next_pc <= 55 then
+        _registers[2] = {["key"] = 0, ["lv"] = 0, ["evo"] = 0}
+    end
+    if _next_pc <= 56 then
+        _registers[2]["key"] = _registers[1]
+    end
+    if _next_pc <= 58 then
+        _registers[3] = _upvalues[1][1]
+    end
+    if _next_pc <= 59 then
+        _registers[3] = _registers[3]["LevelOf"]
+    end
+    if _next_pc <= 61 then
+        _registers[4] = _registers[0]
+    end
+    if _next_pc <= 62 then
+        _registers[5] = _registers[1]
+    end
+    if _next_pc <= 63 then
+        _registers[3] = _registers[3](_registers[4], _registers[5])
+        _result_top = 6
+    end
+    if _next_pc <= 65 then
+        _registers[2]["lv"] = _registers[3]
+    end
+    if _next_pc <= 67 then
+        _registers[3] = false
+    end
+    if _next_pc <= 68 then
+        _registers[5] = _registers[0]["evo"]
+    end
+    if _next_pc <= 70 then
+    end
+    if _next_pc <= 71 then
+        _registers[4] = type
+    end
+    if _next_pc <= 73 then
+        _registers[4] = _registers[4](_registers[5])
+        _result_top = 6
+    end
+    if _next_pc <= 74 then
+        if not (_registers[4] == "table") then
+            _next_pc = 83
+        end
+    end
+    if _next_pc <= 76 then
+        _registers[5] = _registers[0]["evo"]
+    end
+    if _next_pc <= 78 then
+        _registers[4] = _registers[5][_registers[1]]
+    end
+    if _next_pc <= 79 then
+        if (_registers[4] == true) then
+            _next_pc = 82
+        end
+    end
+    if _next_pc <= 81 then
+        _registers[3] = false
+        _next_pc = 83
+    end
+    if _next_pc <= 82 then
+        _registers[3] = true
+    end
+    if _next_pc <= 83 then
+        _registers[2]["evo"] = _registers[3]
+    end
+    if _next_pc <= 85 then
+        return _registers[2]
+    end
+    if _next_pc <= 86 then
+        _registers[2] = nil
+    end
+    if _next_pc <= 87 then
+        return _registers[2]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[2]}
+    _captures[1] = {_registers[0]}
+end
+_registers[0]["Title"] = _registers[5]
+do
+    local _captures = {}
+    _registers[5] = (function(_upvalues)
+    return function(arg0)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 6
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    if _next_pc <= 0 then
+        _registers[1] = false
+    end
+    if _next_pc <= 1 then
+    end
+    if _next_pc <= 2 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 3 then
+        _registers[2] = type
+    end
+    if _next_pc <= 5 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 6
+    end
+    if _next_pc <= 6 then
+        if not (_registers[2] == "table") then
+            _next_pc = 34
+        end
+    end
+    if _next_pc <= 8 then
+        _registers[2] = _registers[0]["border"]
+    end
+    if _next_pc <= 10 then
+    end
+    if _next_pc <= 11 then
+        _registers[5] = _registers[2]
+    end
+    if _next_pc <= 12 then
+        _registers[4] = type
+    end
+    if _next_pc <= 14 then
+        _registers[4] = _registers[4](_registers[5])
+        _result_top = 6
+    end
+    if _next_pc <= 15 then
+        if not (_registers[4] == "string") then
+            _next_pc = 24
+        end
+    end
+    if _next_pc <= 17 then
+        _registers[3] = string["match"]
+    end
+    if _next_pc <= 19 then
+        _registers[4] = _registers[2]
+    end
+    if _next_pc <= 20 then
+        _registers[5] = "^bond:([%w_]+)$"
+    end
+    if _next_pc <= 21 then
+        _registers[3] = _registers[3](_registers[4], _registers[5])
+        _result_top = 6
+    end
+    if _next_pc <= 23 then
+        if _registers[3] then
+            _next_pc = 25
+        end
+    end
+    if _next_pc <= 24 then
+        _registers[3] = nil
+    end
+    if _next_pc <= 25 then
+        if not _registers[3] then
+            _next_pc = 33
+        end
+    end
+    if _next_pc <= 26 then
+        _registers[5] = _upvalues[0][1]
+    end
+    if _next_pc <= 27 then
+        _registers[5] = _registers[5]["Chars"]
+    end
+    if _next_pc <= 29 then
+        _registers[4] = _registers[5][_registers[3]]
+    end
+    if _next_pc <= 30 then
+        if not _registers[4] then
+            _next_pc = 33
+        end
+    end
+    if _next_pc <= 31 then
+        _registers[1] = _registers[3]
+    end
+    if _next_pc <= 32 then
+        if _registers[1] then
+            _next_pc = 34
+        end
+    end
+    if _next_pc <= 33 then
+        _registers[1] = nil
+    end
+    if _next_pc <= 34 then
+        if not _registers[1] then
+            _next_pc = 86
+        end
+    end
+    if _next_pc <= 35 then
+        _registers[2] = _registers[0]["owned"]
+    end
+    if _next_pc <= 37 then
+        if not _registers[2] then
+            _next_pc = 86
+        end
+    end
+    if _next_pc <= 38 then
+        _registers[3] = _registers[0]["owned"]
+    end
+    if _next_pc <= 40 then
+        _registers[2] = _registers[3][_registers[1]]
+    end
+    if _next_pc <= 41 then
+        if (_registers[2] == nil) then
+            _next_pc = 86
+        end
+    end
+    if _next_pc <= 43 then
+        _registers[2] = _upvalues[1][1]
+    end
+    if _next_pc <= 44 then
+        _registers[2] = _registers[2]["LevelOf"]
+    end
+    if _next_pc <= 46 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 47 then
+        _registers[4] = _registers[1]
+    end
+    if _next_pc <= 48 then
+        _registers[2] = _registers[2](_registers[3], _registers[4])
+        _result_top = 6
+    end
+    if _next_pc <= 50 then
+        _registers[3] = _upvalues[1][1]
+    end
+    if _next_pc <= 51 then
+        _registers[3] = _registers[3]["BorderAt"]
+    end
+    if _next_pc <= 53 then
+        if not (_registers[3] <= _registers[2]) then
+            _next_pc = 86
+        end
+    end
+    if _next_pc <= 55 then
+        _registers[2] = {["key"] = 0, ["lv"] = 0, ["evo"] = 0}
+    end
+    if _next_pc <= 56 then
+        _registers[2]["key"] = _registers[1]
+    end
+    if _next_pc <= 58 then
+        _registers[3] = _upvalues[1][1]
+    end
+    if _next_pc <= 59 then
+        _registers[3] = _registers[3]["LevelOf"]
+    end
+    if _next_pc <= 61 then
+        _registers[4] = _registers[0]
+    end
+    if _next_pc <= 62 then
+        _registers[5] = _registers[1]
+    end
+    if _next_pc <= 63 then
+        _registers[3] = _registers[3](_registers[4], _registers[5])
+        _result_top = 6
+    end
+    if _next_pc <= 65 then
+        _registers[2]["lv"] = _registers[3]
+    end
+    if _next_pc <= 67 then
+        _registers[3] = false
+    end
+    if _next_pc <= 68 then
+        _registers[5] = _registers[0]["evo"]
+    end
+    if _next_pc <= 70 then
+    end
+    if _next_pc <= 71 then
+        _registers[4] = type
+    end
+    if _next_pc <= 73 then
+        _registers[4] = _registers[4](_registers[5])
+        _result_top = 6
+    end
+    if _next_pc <= 74 then
+        if not (_registers[4] == "table") then
+            _next_pc = 83
+        end
+    end
+    if _next_pc <= 76 then
+        _registers[5] = _registers[0]["evo"]
+    end
+    if _next_pc <= 78 then
+        _registers[4] = _registers[5][_registers[1]]
+    end
+    if _next_pc <= 79 then
+        if (_registers[4] == true) then
+            _next_pc = 82
+        end
+    end
+    if _next_pc <= 81 then
+        _registers[3] = false
+        _next_pc = 83
+    end
+    if _next_pc <= 82 then
+        _registers[3] = true
+    end
+    if _next_pc <= 83 then
+        _registers[2]["evo"] = _registers[3]
+    end
+    if _next_pc <= 85 then
+        return _registers[2]
+    end
+    if _next_pc <= 86 then
+        _registers[2] = nil
+    end
+    if _next_pc <= 87 then
+        return _registers[2]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[2]}
+    _captures[1] = {_registers[0]}
+end
+_registers[0]["Border"] = _registers[5]
+do
+    local _captures = {}
+    _registers[5] = (function(_upvalues)
+    return function(arg0)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 7
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    if _next_pc <= 0 then
+        _registers[2] = _upvalues[0][1]
+    end
+    if _next_pc <= 1 then
+        _registers[2] = _registers[2]["Chars"]
+    end
+    if _next_pc <= 3 then
+        _registers[1] = _registers[2][_registers[0]]
+    end
+    if _next_pc <= 4 then
+        if not _registers[1] then
+            _next_pc = 8
+        end
+    end
+    if _next_pc <= 5 then
+        _registers[2] = _registers[1]["color"]
+    end
+    if _next_pc <= 7 then
+        if _registers[2] then
+            _next_pc = 15
+        end
+    end
+    if _next_pc <= 8 then
+        _registers[2] = Color3["fromRGB"]
+    end
+    if _next_pc <= 10 then
+        _registers[3] = 255
+    end
+    if _next_pc <= 11 then
+        _registers[4] = 210
+    end
+    if _next_pc <= 12 then
+        _registers[5] = 70
+    end
+    if _next_pc <= 13 then
+        _registers[2] = _registers[2](_registers[3], _registers[4], _registers[5])
+        _result_top = 7
+    end
+    if _next_pc <= 15 then
+        if not _registers[1] then
+            _next_pc = 19
+        end
+    end
+    if _next_pc <= 16 then
+        _registers[3] = _registers[1]["color2"]
+    end
+    if _next_pc <= 18 then
+        if _registers[3] then
+            _next_pc = 26
+        end
+    end
+    if _next_pc <= 19 then
+        _registers[3] = Color3["new"]
+    end
+    if _next_pc <= 21 then
+        _registers[4] = 1
+    end
+    if _next_pc <= 22 then
+        _registers[5] = 1
+    end
+    if _next_pc <= 23 then
+        _registers[6] = 1
+    end
+    if _next_pc <= 24 then
+        _registers[3] = _registers[3](_registers[4], _registers[5], _registers[6])
+        _result_top = 7
+    end
+    if _next_pc <= 26 then
+        return _registers[2], _registers[3]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[2]}
+end
+_registers[0]["Colors"] = _registers[5]
+do
+    local _captures = {}
+    _registers[5] = (function(_upvalues)
+    return function(arg0, arg1, arg2, arg3)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 22
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    _registers[1] = arg1
+    _registers[2] = arg2
+    _registers[3] = arg3
+    if _next_pc <= 0 then
+        _registers[5] = _upvalues[0][1]
+    end
+    if _next_pc <= 1 then
+        _registers[5] = _registers[5]["Rewards"]
+    end
+    if _next_pc <= 3 then
+        _registers[4] = _registers[5][_registers[1]]
+    end
+    if _next_pc <= 4 then
+        if _registers[4] then
+            _next_pc = 7
+        end
+    end
+    if _next_pc <= 5 then
+        _registers[4] = {}
+    end
+    if _next_pc <= 7 then
+        _registers[5] = {}
+    end
+    if _next_pc <= 9 then
+        _registers[6] = _registers[4]["gems"]
+    end
+    if _next_pc <= 11 then
+        if not _registers[6] then
+            _next_pc = 56
+        end
+    end
+    if _next_pc <= 12 then
+        _registers[7] = _registers[4]["gems"]
+    end
+    if _next_pc <= 14 then
+    end
+    if _next_pc <= 15 then
+        _registers[6] = tostring
+    end
+    if _next_pc <= 17 then
+        _registers[6] = _registers[6](_registers[7])
+        _result_top = 22
+    end
+    if _next_pc <= 18 then
+        _registers[7] = _registers[6]
+        _registers[6] = _registers[7]:reverse()
+        _result_top = 22
+    end
+    if _next_pc <= 22 then
+        _registers[8] = "(%d%d%d)"
+    end
+    if _next_pc <= 23 then
+        _registers[9] = "%1,"
+    end
+    if _next_pc <= 24 then
+        _registers[7] = _registers[6]
+        _registers[6] = _registers[7]:gsub(_registers[8], _registers[9])
+        _result_top = 22
+    end
+    if _next_pc <= 28 then
+        _registers[7] = _registers[6]
+        _registers[6] = _registers[7]:reverse()
+        _result_top = 22
+    end
+    if _next_pc <= 32 then
+        _registers[10] = "+"
+    end
+    if _next_pc <= 33 then
+        _registers[14] = 1
+    end
+    if _next_pc <= 34 then
+        _registers[15] = 1
+    end
+    if _next_pc <= 35 then
+        _registers[13] = _registers[6]
+        _registers[12] = _registers[13]:sub(_registers[14], _registers[15])
+        _result_top = 22
+    end
+    if _next_pc <= 39 then
+        if not (_registers[12] == ",") then
+            _next_pc = 47
+        end
+    end
+    if _next_pc <= 41 then
+        _registers[13] = 2
+    end
+    if _next_pc <= 42 then
+        _registers[12] = _registers[6]
+        _registers[11] = _registers[12]:sub(_registers[13])
+        _result_top = 22
+    end
+    if _next_pc <= 46 then
+        if _registers[11] then
+            _next_pc = 48
+        end
+    end
+    if _next_pc <= 47 then
+        _registers[11] = _registers[6]
+    end
+    if _next_pc <= 48 then
+        _registers[12] = " GEMS"
+    end
+    if _next_pc <= 49 then
+        _registers[9] = (_registers[10] .. _registers[11] .. _registers[12])
+    end
+    if _next_pc <= 50 then
+    end
+    if _next_pc <= 52 then
+        _registers[8] = _registers[5]
+    end
+    if _next_pc <= 53 then
+        _registers[7] = table["insert"]
+    end
+    if _next_pc <= 55 then
+        _registers[7](_registers[8], _registers[9])
+        _result_top = 22
+    end
+    if _next_pc <= 56 then
+        _registers[6] = _registers[4]["tokens"]
+    end
+    if _next_pc <= 58 then
+        if not _registers[6] then
+            _next_pc = 78
+        end
+    end
+    if _next_pc <= 59 then
+        _registers[9] = "+"
+    end
+    if _next_pc <= 60 then
+        _registers[10] = _registers[4]["tokens"]
+    end
+    if _next_pc <= 62 then
+        _registers[11] = " CREST TOKEN"
+    end
+    if _next_pc <= 63 then
+        _registers[13] = _registers[4]["tokens"]
+    end
+    if _next_pc <= 65 then
+        _registers[14] = 1
+    end
+    if _next_pc <= 66 then
+        if not (_registers[14] < _registers[13]) then
+            _next_pc = 70
+        end
+    end
+    if _next_pc <= 68 then
+        _registers[12] = "S"
+    end
+    if _next_pc <= 69 then
+        _next_pc = 71
+    end
+    if _next_pc <= 70 then
+        _registers[12] = ""
+    end
+    if _next_pc <= 71 then
+        _registers[8] = (_registers[9] .. _registers[10] .. _registers[11] .. _registers[12])
+    end
+    if _next_pc <= 72 then
+    end
+    if _next_pc <= 74 then
+        _registers[7] = _registers[5]
+    end
+    if _next_pc <= 75 then
+        _registers[6] = table["insert"]
+    end
+    if _next_pc <= 77 then
+        _registers[6](_registers[7], _registers[8])
+        _result_top = 22
+    end
+    if _next_pc <= 78 then
+        _registers[6] = _registers[4]["eggs"]
+    end
+    if _next_pc <= 80 then
+        if not _registers[6] then
+            _next_pc = 100
+        end
+    end
+    if _next_pc <= 81 then
+        _registers[9] = "+"
+    end
+    if _next_pc <= 82 then
+        _registers[10] = _registers[4]["eggs"]
+    end
+    if _next_pc <= 84 then
+        _registers[11] = " PET EGG"
+    end
+    if _next_pc <= 85 then
+        _registers[13] = _registers[4]["eggs"]
+    end
+    if _next_pc <= 87 then
+        _registers[14] = 1
+    end
+    if _next_pc <= 88 then
+        if not (_registers[14] < _registers[13]) then
+            _next_pc = 92
+        end
+    end
+    if _next_pc <= 90 then
+        _registers[12] = "S"
+    end
+    if _next_pc <= 91 then
+        _next_pc = 93
+    end
+    if _next_pc <= 92 then
+        _registers[12] = ""
+    end
+    if _next_pc <= 93 then
+        _registers[8] = (_registers[9] .. _registers[10] .. _registers[11] .. _registers[12])
+    end
+    if _next_pc <= 94 then
+    end
+    if _next_pc <= 96 then
+        _registers[7] = _registers[5]
+    end
+    if _next_pc <= 97 then
+        _registers[6] = table["insert"]
+    end
+    if _next_pc <= 99 then
+        _registers[6](_registers[7], _registers[8])
+        _result_top = 22
+    end
+    if _next_pc <= 100 then
+        _registers[6] = _registers[4]["scrolls"]
+    end
+    if _next_pc <= 102 then
+        if not _registers[6] then
+            _next_pc = 132
+        end
+    end
+    if _next_pc <= 103 then
+        _registers[6] = {["s"] = "SMALL", ["m"] = "MEDIUM", ["l"] = "LARGE"}
+    end
+    if _next_pc <= 104 then
+        _registers[7] = pairs
+    end
+    if _next_pc <= 106 then
+        _registers[8] = _registers[4]["scrolls"]
+    end
+    if _next_pc <= 108 then
+        _registers[7], _registers[8], _registers[9] = _registers[7](_registers[8])
+        _result_top = 22
+    end
+    if _next_pc <= 110 then
+        for _for_value_110_0, _for_value_110_1 in _registers[7], _registers[8], _registers[9] do
+            _next_pc = 111
+            _registers[10] = _for_value_110_0
+            _registers[11] = _for_value_110_1
+            _registers[9] = _for_value_110_0
+            if _next_pc <= 111 then
+                _registers[15] = "+"
+            end
+            if _next_pc <= 112 then
+                _registers[16] = _registers[11]
+            end
+            if _next_pc <= 113 then
+                _registers[17] = " "
+            end
+            if _next_pc <= 114 then
+                _registers[19] = _registers[6][_registers[10]]
+            end
+            if _next_pc <= 115 then
+                _registers[18] = (_registers[19] or "")
+            end
+            if _next_pc <= 116 then
+                _registers[19] = " XP SCROLL"
+            end
+            if _next_pc <= 117 then
+                _registers[21] = 1
+            end
+            if _next_pc <= 118 then
+                if not (_registers[21] < _registers[11]) then
+                    _next_pc = 122
+                end
+            end
+            if _next_pc <= 120 then
+                _registers[20] = "S"
+            end
+            if _next_pc <= 121 then
+                _next_pc = 123
+            end
+            if _next_pc <= 122 then
+                _registers[20] = ""
+            end
+            if _next_pc <= 123 then
+                _registers[14] = (_registers[15] .. _registers[16] .. _registers[17] .. _registers[18] .. _registers[19] .. _registers[20])
+            end
+            if _next_pc <= 124 then
+            end
+            if _next_pc <= 126 then
+                _registers[13] = _registers[5]
+            end
+            if _next_pc <= 127 then
+                _registers[12] = table["insert"]
+            end
+            if _next_pc <= 129 then
+                _registers[12](_registers[13], _registers[14])
+                _result_top = 22
+            end
+        end
+    end
+    if _next_pc <= 132 then
+        _registers[7] = _upvalues[0][1]
+    end
+    if _next_pc <= 133 then
+        _registers[7] = _registers[7]["Bonus"]
+    end
+    if _next_pc <= 135 then
+        _registers[6] = _registers[7][_registers[1]]
+    end
+    if _next_pc <= 136 then
+        if not _registers[6] then
+            _next_pc = 170
+        end
+    end
+    if _next_pc <= 137 then
+        _registers[8] = "+"
+    end
+    if _next_pc <= 138 then
+        _registers[12] = _registers[6]["hp"]
+    end
+    if _next_pc <= 140 then
+        _registers[11] = (_registers[12] * 100.0)
+    end
+    if _next_pc <= 141 then
+        _registers[10] = (_registers[11] + 0.5)
+    end
+    if _next_pc <= 142 then
+    end
+    if _next_pc <= 143 then
+        _registers[9] = math["floor"]
+    end
+    if _next_pc <= 145 then
+        _registers[9] = _registers[9](_registers[10])
+        _result_top = 22
+    end
+    if _next_pc <= 146 then
+        _registers[10] = "% HP AND ATK"
+    end
+    if _next_pc <= 147 then
+        _registers[7] = (_registers[8] .. _registers[9] .. _registers[10])
+    end
+    if _next_pc <= 148 then
+        _registers[8] = _registers[6]["en"]
+    end
+    if _next_pc <= 150 then
+        if not _registers[8] then
+            _next_pc = 163
+        end
+    end
+    if _next_pc <= 151 then
+        _registers[8] = _registers[7]
+    end
+    if _next_pc <= 152 then
+        _registers[9] = ", +"
+    end
+    if _next_pc <= 153 then
+        _registers[13] = _registers[6]["en"]
+    end
+    if _next_pc <= 155 then
+        _registers[12] = (_registers[13] * 100.0)
+    end
+    if _next_pc <= 156 then
+        _registers[11] = (_registers[12] + 0.5)
+    end
+    if _next_pc <= 157 then
+    end
+    if _next_pc <= 158 then
+        _registers[10] = math["floor"]
+    end
+    if _next_pc <= 160 then
+        _registers[10] = _registers[10](_registers[11])
+        _result_top = 22
+    end
+    if _next_pc <= 161 then
+        _registers[11] = "% ENERGY"
+    end
+    if _next_pc <= 162 then
+        _registers[7] = (_registers[8] .. _registers[9] .. _registers[10] .. _registers[11])
+    end
+    if _next_pc <= 163 then
+    end
+    if _next_pc <= 165 then
+        _registers[9] = _registers[5]
+    end
+    if _next_pc <= 166 then
+        _registers[10] = _registers[7]
+    end
+    if _next_pc <= 167 then
+        _registers[8] = table["insert"]
+    end
+    if _next_pc <= 169 then
+        _registers[8](_registers[9], _registers[10])
+        _result_top = 22
+    end
+    if _next_pc <= 170 then
+        _registers[7] = _registers[4]["title"]
+    end
+    if _next_pc <= 172 then
+        if not _registers[7] then
+            _next_pc = 192
+        end
+    end
+    if _next_pc <= 173 then
+        if not _registers[3] then
+            _next_pc = 176
+        end
+    end
+    if _next_pc <= 174 then
+        _registers[9] = "NEW TITLE"
+    end
+    if _next_pc <= 175 then
+        _next_pc = 186
+    end
+    if _next_pc <= 176 then
+        _registers[10] = "TITLE: "
+    end
+    if _next_pc <= 177 then
+        _registers[11] = _upvalues[0][1]
+    end
+    if _next_pc <= 178 then
+        _registers[11] = _registers[11]["TitleText"]
+    end
+    if _next_pc <= 180 then
+        _registers[12] = _registers[0]
+    end
+    if _next_pc <= 181 then
+        _registers[13] = _registers[1]
+    end
+    if _next_pc <= 182 then
+        _registers[14] = _registers[2]
+    end
+    if _next_pc <= 183 then
+        _registers[11] = _registers[11](_registers[12], _registers[13], _registers[14])
+        _result_top = 22
+    end
+    if _next_pc <= 185 then
+        _registers[9] = (_registers[10] .. _registers[11])
+    end
+    if _next_pc <= 186 then
+    end
+    if _next_pc <= 188 then
+        _registers[8] = _registers[5]
+    end
+    if _next_pc <= 189 then
+        _registers[7] = table["insert"]
+    end
+    if _next_pc <= 191 then
+        _registers[7](_registers[8], _registers[9])
+        _result_top = 22
+    end
+    if _next_pc <= 192 then
+        _registers[7] = _registers[4]["border"]
+    end
+    if _next_pc <= 194 then
+        if not _registers[7] then
+            _next_pc = 214
+        end
+    end
+    if _next_pc <= 195 then
+        if not _registers[3] then
+            _next_pc = 198
+        end
+    end
+    if _next_pc <= 196 then
+        _registers[10] = "NEW "
+    end
+    if _next_pc <= 197 then
+        _next_pc = 199
+    end
+    if _next_pc <= 198 then
+        _registers[10] = ""
+    end
+    if _next_pc <= 199 then
+        _registers[12] = _upvalues[0][1]
+    end
+    if _next_pc <= 200 then
+        _registers[12] = _registers[12]["Max"]
+    end
+    if _next_pc <= 202 then
+        if not (_registers[12] <= _registers[1]) then
+            _next_pc = 206
+        end
+    end
+    if _next_pc <= 204 then
+        _registers[11] = "MOVING BORDER"
+    end
+    if _next_pc <= 205 then
+        _next_pc = 207
+    end
+    if _next_pc <= 206 then
+        _registers[11] = "BORDER"
+    end
+    if _next_pc <= 207 then
+        _registers[9] = (_registers[10] .. _registers[11])
+    end
+    if _next_pc <= 208 then
+    end
+    if _next_pc <= 210 then
+        _registers[8] = _registers[5]
+    end
+    if _next_pc <= 211 then
+        _registers[7] = table["insert"]
+    end
+    if _next_pc <= 213 then
+        _registers[7](_registers[8], _registers[9])
+        _result_top = 22
+    end
+    if _next_pc <= 214 then
+        _registers[7] = table["concat"]
+    end
+    if _next_pc <= 216 then
+        _registers[8] = _registers[5]
+    end
+    if _next_pc <= 217 then
+        if not _registers[3] then
+            _next_pc = 220
+        end
+    end
+    if _next_pc <= 218 then
+        _registers[9] = ", "
+    end
+    if _next_pc <= 219 then
+        _next_pc = 221
+    end
+    if _next_pc <= 220 then
+        _registers[9] = "  +  "
+    end
+    if _next_pc <= 221 then
+        _store_results(7, _registers[7](_registers[8], _registers[9]))
+    end
+    if _next_pc <= 222 then
+        return _read_results(7)
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[0]}
+end
+_registers[0]["RewardText"] = _registers[5]
+do
+    local _captures = {}
+    _registers[5] = (function(_upvalues)
+    return function(arg0)
+    local _registers = {}
+    local _next_pc = 0
+    local _result_top = 13
+    local _result_pack, _result_unpack = table.pack, table.unpack
+    local function _store_results(first, ...)
+        local values = _result_pack(...)
+        for i = 1, values.n do
+            local slot = first+i-1
+            _registers[slot] = values[i]
+        end
+        _result_top = first+values.n
+    end
+    local function _read_results(first)
+        local values = {}
+        for slot = first, _result_top-1 do
+            values[slot-first+1] = _registers[slot]
+        end
+        return _result_unpack(values, 1, _result_top-first)
+    end
+    _registers[0] = arg0
+    if _next_pc <= 0 then
+        _registers[2] = _registers[0]["bond"]
+    end
+    if _next_pc <= 2 then
+    end
+    if _next_pc <= 3 then
+        _registers[1] = type
+    end
+    if _next_pc <= 5 then
+        _registers[1] = _registers[1](_registers[2])
+        _result_top = 13
+    end
+    if _next_pc <= 6 then
+        if (_registers[1] == "table") then
+            _next_pc = 12
+        end
+    end
+    if _next_pc <= 8 then
+        _registers[1] = {}
+    end
+    if _next_pc <= 10 then
+        _registers[0]["bond"] = _registers[1]
+    end
+    if _next_pc <= 12 then
+        _registers[2] = _upvalues[0][1]
+    end
+    if _next_pc <= 13 then
+        _registers[2] = _registers[2]["Need"]
+    end
+    if _next_pc <= 15 then
+        _registers[3] = _upvalues[0][1]
+    end
+    if _next_pc <= 16 then
+        _registers[3] = _registers[3]["Max"]
+    end
+    if _next_pc <= 18 then
+        _registers[1] = _registers[2][_registers[3]]
+    end
+    if _next_pc <= 19 then
+        _registers[2] = pairs
+    end
+    if _next_pc <= 21 then
+        _registers[3] = _registers[0]["bond"]
+    end
+    if _next_pc <= 23 then
+        _registers[2], _registers[3], _registers[4] = _registers[2](_registers[3])
+        _result_top = 13
+    end
+    if _next_pc <= 25 then
+        for _for_value_25_0, _for_value_25_1 in _registers[2], _registers[3], _registers[4] do
+            _next_pc = 26
+            _registers[5] = _for_value_25_0
+            _registers[6] = _for_value_25_1
+            _registers[4] = _for_value_25_0
+            if _next_pc <= 26 then
+            end
+            if _next_pc <= 27 then
+                _registers[8] = _registers[6]
+            end
+            if _next_pc <= 28 then
+                _registers[7] = tonumber
+            end
+            if _next_pc <= 30 then
+                _registers[7] = _registers[7](_registers[8])
+                _result_top = 13
+            end
+            if _next_pc <= 31 then
+            end
+            if _next_pc <= 32 then
+                _registers[9] = _registers[5]
+            end
+            if _next_pc <= 33 then
+                _registers[8] = type
+            end
+            if _next_pc <= 35 then
+                _registers[8] = _registers[8](_registers[9])
+                _result_top = 13
+            end
+            if _next_pc <= 36 then
+                if not (_registers[8] == "string") then
+                    _next_pc = 49
+                end
+            end
+            if _next_pc <= 38 then
+                _registers[9] = _upvalues[1][1]
+            end
+            if _next_pc <= 39 then
+                _registers[9] = _registers[9]["Chars"]
+            end
+            if _next_pc <= 41 then
+                _registers[8] = _registers[9][_registers[5]]
+            end
+            if _next_pc <= 42 then
+                if not _registers[8] then
+                    _next_pc = 49
+                end
+            end
+            if _next_pc <= 43 then
+                if not _registers[7] then
+                    _next_pc = 49
+                end
+            end
+            if _next_pc <= 44 then
+                if not (_registers[7] == _registers[7]) then
+                    _next_pc = 49
+                end
+            end
+            if _next_pc <= 46 then
+                _registers[8] = 0
+            end
+            if _next_pc <= 47 then
+                if not (_registers[7] <= _registers[8]) then
+                    _next_pc = 54
+                end
+            end
+            if _next_pc <= 49 then
+                _registers[8] = _registers[0]["bond"]
+            end
+            if _next_pc <= 51 then
+                _registers[9] = nil
+            end
+            if _next_pc <= 52 then
+                _registers[8][_registers[5]] = _registers[9]
+            end
+            if _next_pc <= 53 then
+                _next_pc = 69
+            end
+            if _next_pc <= 54 then
+                _registers[8] = _registers[0]["bond"]
+            end
+            if _next_pc <= 56 then
+            end
+            if _next_pc <= 57 then
+                _registers[11] = _registers[7]
+            end
+            if _next_pc <= 58 then
+                _registers[10] = math["floor"]
+            end
+            if _next_pc <= 60 then
+                _registers[10] = _registers[10](_registers[11])
+                _result_top = 13
+            end
+            if _next_pc <= 61 then
+                _registers[11] = 0
+            end
+            if _next_pc <= 62 then
+            end
+            if _next_pc <= 64 then
+                _registers[12] = _registers[1]
+            end
+            if _next_pc <= 65 then
+                _registers[9] = math["clamp"]
+            end
+            if _next_pc <= 67 then
+                _registers[9] = _registers[9](_registers[10], _registers[11], _registers[12])
+                _result_top = 13
+            end
+            if _next_pc <= 68 then
+                _registers[8][_registers[5]] = _registers[9]
+            end
+        end
+    end
+    if _next_pc <= 71 then
+        _registers[2] = _registers[0]["bondOn"]
+    end
+    if _next_pc <= 73 then
+        if (_registers[2] == nil) then
+            _next_pc = 108
+        end
+    end
+    if _next_pc <= 75 then
+        _registers[3] = _registers[0]["bondOn"]
+    end
+    if _next_pc <= 77 then
+    end
+    if _next_pc <= 78 then
+        _registers[2] = type
+    end
+    if _next_pc <= 80 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 13
+    end
+    if _next_pc <= 81 then
+        if not (_registers[2] == "string") then
+            _next_pc = 105
+        end
+    end
+    if _next_pc <= 83 then
+        _registers[3] = _upvalues[1][1]
+    end
+    if _next_pc <= 84 then
+        _registers[3] = _registers[3]["Chars"]
+    end
+    if _next_pc <= 86 then
+        _registers[4] = _registers[0]["bondOn"]
+    end
+    if _next_pc <= 88 then
+        _registers[2] = _registers[3][_registers[4]]
+    end
+    if _next_pc <= 89 then
+        if not _registers[2] then
+            _next_pc = 105
+        end
+    end
+    if _next_pc <= 90 then
+        _registers[3] = _registers[0]["owned"]
+    end
+    if _next_pc <= 92 then
+    end
+    if _next_pc <= 93 then
+        _registers[2] = type
+    end
+    if _next_pc <= 95 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 13
+    end
+    if _next_pc <= 96 then
+        if not (_registers[2] == "table") then
+            _next_pc = 105
+        end
+    end
+    if _next_pc <= 98 then
+        _registers[3] = _registers[0]["owned"]
+    end
+    if _next_pc <= 100 then
+        _registers[4] = _registers[0]["bondOn"]
+    end
+    if _next_pc <= 102 then
+        _registers[2] = _registers[3][_registers[4]]
+    end
+    if _next_pc <= 103 then
+        if not (_registers[2] == nil) then
+            _next_pc = 108
+        end
+    end
+    if _next_pc <= 105 then
+        _registers[2] = nil
+    end
+    if _next_pc <= 106 then
+        _registers[0]["bondOn"] = _registers[2]
+    end
+    if _next_pc <= 108 then
+        _registers[2] = _registers[0]["title"]
+    end
+    if _next_pc <= 110 then
+        if (_registers[2] == nil) then
+            _next_pc = 129
+        end
+    end
+    if _next_pc <= 112 then
+        _registers[2] = _upvalues[0][1]
+    end
+    if _next_pc <= 113 then
+        _registers[2] = _registers[2]["Title"]
+    end
+    if _next_pc <= 115 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 116 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 13
+    end
+    if _next_pc <= 118 then
+        if _registers[2] then
+            _next_pc = 129
+        end
+    end
+    if _next_pc <= 119 then
+        _registers[2] = _upvalues[2][1]
+    end
+    if _next_pc <= 120 then
+        _registers[2] = _registers[2]["TitleOn"]
+    end
+    if _next_pc <= 122 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 123 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 13
+    end
+    if _next_pc <= 125 then
+        if _registers[2] then
+            _next_pc = 129
+        end
+    end
+    if _next_pc <= 126 then
+        _registers[2] = nil
+    end
+    if _next_pc <= 127 then
+        _registers[0]["title"] = _registers[2]
+    end
+    if _next_pc <= 129 then
+        _registers[2] = _registers[0]["border"]
+    end
+    if _next_pc <= 131 then
+        if (_registers[2] == nil) then
+            _next_pc = 143
+        end
+    end
+    if _next_pc <= 133 then
+        _registers[2] = _upvalues[0][1]
+    end
+    if _next_pc <= 134 then
+        _registers[2] = _registers[2]["Border"]
+    end
+    if _next_pc <= 136 then
+        _registers[3] = _registers[0]
+    end
+    if _next_pc <= 137 then
+        _registers[2] = _registers[2](_registers[3])
+        _result_top = 13
+    end
+    if _next_pc <= 139 then
+        if _registers[2] then
+            _next_pc = 143
+        end
+    end
+    if _next_pc <= 140 then
+        _registers[2] = nil
+    end
+    if _next_pc <= 141 then
+        _registers[0]["border"] = _registers[2]
+    end
+    if _next_pc <= 143 then
+        _registers[2] = _registers[0]["bond"]
+    end
+    if _next_pc <= 145 then
+        return _registers[2]
+    end
+end
+end)(_captures)
+    _captures[0] = {_registers[0]}
+    _captures[1] = {_registers[2]}
+    _captures[2] = {_registers[1]}
+end
+_registers[0]["Clean"] = _registers[5]
+return _registers[0]
