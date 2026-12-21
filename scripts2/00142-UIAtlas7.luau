@@ -1,0 +1,56 @@
+-- Reconstructed from Luau bytecode. Original comments and names are not restored.
+local _registers = {}
+_registers[0] = {["Icons"] = 0}
+_registers[1] = {["el_fire"] = 0, ["el_water"] = 0, ["el_nature"] = 0, ["el_light"] = 0, ["el_dark"] = 0}
+_registers[2] = {}
+_registers[3] = 4
+_registers[4] = 4
+_registers[5] = 88
+_registers[6] = 88
+_registers[2][1] = _registers[3]
+_registers[2][2] = _registers[4]
+_registers[2][3] = _registers[5]
+_registers[2][4] = _registers[6]
+_registers[1]["el_fire"] = _registers[2]
+_registers[2] = {}
+_registers[3] = 100
+_registers[4] = 4
+_registers[5] = 88
+_registers[6] = 88
+_registers[2][1] = _registers[3]
+_registers[2][2] = _registers[4]
+_registers[2][3] = _registers[5]
+_registers[2][4] = _registers[6]
+_registers[1]["el_water"] = _registers[2]
+_registers[2] = {}
+_registers[3] = 196
+_registers[4] = 4
+_registers[5] = 88
+_registers[6] = 88
+_registers[2][1] = _registers[3]
+_registers[2][2] = _registers[4]
+_registers[2][3] = _registers[5]
+_registers[2][4] = _registers[6]
+_registers[1]["el_nature"] = _registers[2]
+_registers[2] = {}
+_registers[3] = 292
+_registers[4] = 4
+_registers[5] = 88
+_registers[6] = 88
+_registers[2][1] = _registers[3]
+_registers[2][2] = _registers[4]
+_registers[2][3] = _registers[5]
+_registers[2][4] = _registers[6]
+_registers[1]["el_light"] = _registers[2]
+_registers[2] = {}
+_registers[3] = 388
+_registers[4] = 4
+_registers[5] = 88
+_registers[6] = 88
+_registers[2][1] = _registers[3]
+_registers[2][2] = _registers[4]
+_registers[2][3] = _registers[5]
+_registers[2][4] = _registers[6]
+_registers[1]["el_dark"] = _registers[2]
+_registers[0]["Icons"] = _registers[1]
+return _registers[0]
